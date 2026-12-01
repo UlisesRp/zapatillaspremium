@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tu Marca | Zapatillas para dama (demo)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="banner">Envío gratis en compras de $2,500 · Pago seguro con tarjeta</div>
+
+<header>
+  <nav aria-label="Principal"><a href="#coleccion">Colección</a><a href="#marca">Marca</a><a href="#contacto">Contacto</a></nav>
+  <a class="logo" href="#">TU MARCA</a>
+  <button class="cart-btn" id="openCart" aria-label="Abrir carrito">Carrito <span id="count">0</span></button>
+</header>
+
+<main>
+  <section class="hero" id="marca">
+    <div class="stage" aria-hidden="true">
+      <svg viewBox="0 0 440 320" role="img">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e3c7b3"/><stop offset="1" stop-color="#b98e74"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="230" cy="276" rx="170" ry="9" fill="#000" opacity=".12"/>
+        <path d="M98 176 L114 188 L94 270 L85 270 Z" fill="#a9806a"/>
+        <path d="M90 128 C122 118 152 134 178 166 C232 216 300 236 392 256 C350 268 296 262 262 252 C202 234 142 208 106 180 C96 166 88 146 90 128 Z" fill="url(#g)"/>
+        <path d="M178 166 C232 216 300 236 392 256" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="intro">
+      <h1>Elegancia en cada paso</h1>
+      <p>Zapatillas para dama diseñadas con líneas limpias y acabados cuidados. Empezamos con un solo modelo, hecho para durar.</p>
+      <a class="btn" href="#coleccion">Ver el modelo</a>
+    </div>
+  </section>
+
+  <section class="product" id="coleccion">
+    <div class="stage" aria-hidden="true">
+      <svg viewBox="0 0 440 320" id="shoe2">
+        <ellipse cx="230" cy="276" rx="170" ry="9" fill="#000" opacity=".12"/>
+        <path d="M98 176 L114 188 L94 270 L85 270 Z" id="heel" fill="#a9806a"/>
+        <path d="M90 128 C122 118 152 134 178 166 C232 216 300 236 392 256 C350 268 296 262 262 252 C202 234 142 208 106 180 C96 166 88 146 90 128 Z" id="upper" fill="#d2b19b"/>
+      </svg>
+    </div>
+    <div class="info">
+      <h2>Zapatilla Modelo 01</h2>
+      <div class="price">$2,890 MXN</div>
+      <div>
+        <div class="label">Color: <span id="colorName">Nude</span></div>
+        <div class="swatches" id="swatches"></div>
+      </div>
+      <div>
+        <div class="label">Talla (MX)</div>
+        <div class="sizes" id="sizes"></div>
+      </div>
+      <p class="msg" id="msg" role="alert"></p>
+      <button class="btn" id="add">Agregar al carrito</button>
+    </div>
+  </section>
+
+  <section class="perks" id="contacto">
+    <div>Envíos a todo México</div>
+    <div>Pago con tarjeta, seguro</div>
+    <div>Cambios en 15 días</div>
+  </section>
+</main>
+
+<footer><span>© 2026 Tu Marca</span><span>Demo creado por Nuve Works</span></footer>
+
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer" aria-label="Carrito">
+  <div class="drawer-head"><h3>Tu carrito</h3><button class="x" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="total"><span>Total</span><span id="total">$0</span></div>
+  <button class="btn full" id="pay">Pagar con tarjeta</button>
+  <p class="note" id="note">En la tienda real aquí se abre el pago seguro.</p>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
